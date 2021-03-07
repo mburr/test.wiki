@@ -1,3 +1,3 @@
 Welcome to the test wiki!
 
-A link: [upload server](http://172.28.251.229:8080)
+A link: [upload server](http://192.168.1.132:8080)
